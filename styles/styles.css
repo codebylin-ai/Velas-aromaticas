@@ -133,6 +133,33 @@ footer a:hover {
   color: #ae604b;
 }
 
+.navbar-aroma {
+  background-color: #f3e4d4;
+}
+.navbar-aroma .navbar-brand,
+.navbar-aroma .nav-link {
+  color: #34302d;
+  font-weight: bold;
+}
+.navbar-aroma .nav-link:hover, .navbar-aroma .nav-link.active {
+  color: #ae604b;
+}
+.navbar-aroma .navbar-toggler {
+  border-color: #ae604b;
+}
+.navbar-aroma .navbar-toggler:focus {
+  outline: 2px solid #ae604b;
+  outline-offset: 2px;
+}
+
+@media (max-width: 991.98px) {
+  .navbar-aroma .navbar-collapse {
+    padding-top: 1rem;
+  }
+  .navbar-aroma .nav-link {
+    padding: 0.75rem 0;
+  }
+}
 button {
   width: fit-content;
   padding: 12px 24px;

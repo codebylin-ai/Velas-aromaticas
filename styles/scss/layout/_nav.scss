@@ -1,0 +1,62 @@
+@use "../utilities/variables" as v;
+
+.encabezado {
+  nav {
+    ul {
+      display: flex;
+      justify-content: center;
+      gap: 36px;
+      list-style: none;
+    }
+
+    a {
+      color: v.$color-texto;
+      font-size: 1.1rem;
+      font-weight: bold;
+      text-decoration: none;
+
+      &:hover,
+      &[aria-current="page"] {
+        color: v.$color-primario;
+      }
+    }
+  }
+}
+
+.navbar-aroma {
+  background-color: v.$color-superficie;
+
+  .navbar-brand,
+  .nav-link {
+    color: v.$color-texto;
+    font-weight: bold;
+  }
+
+  .nav-link {
+    &:hover,
+    &.active {
+      color: v.$color-primario;
+    }
+  }
+
+  .navbar-toggler {
+    border-color: v.$color-primario;
+
+    &:focus {
+      outline: 2px solid v.$color-primario;
+      outline-offset: 2px;
+    }
+  }
+}
+
+@media (max-width: 991.98px) {
+  .navbar-aroma {
+    .navbar-collapse {
+      padding-top: 1rem;
+    }
+
+    .nav-link {
+      padding: 0.75rem 0;
+    }
+  }
+}

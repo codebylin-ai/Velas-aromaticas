@@ -1,0 +1,47 @@
+@media (max-width: 767.98px) {
+  .layout-inicio {
+    gap: 24px;
+  }
+
+  .presentacion {
+    padding: 22px;
+
+    h1 {
+      font-size: 1.8rem;
+    }
+  }
+
+  .carousel-aroma {
+    .carousel-item img {
+      height: 240px;
+    }
+
+    .carousel-caption {
+      right: 5%;
+      bottom: 15px;
+      left: 5%;
+    }
+  }
+
+  .productos-grid,
+  section[aria-labelledby="titulo-productos"] {
+    grid-template-columns: 1fr;
+    gap: 20px;
+
+    article img {
+      height: 230px;
+    }
+  }
+
+  .pagina-informativa {
+    padding: 35px 0;
+  }
+
+  .contenedor-info h2 {
+    font-size: 2rem;
+  }
+
+  .lista-beneficios {
+    grid-template-columns: 1fr;
+  }
+}

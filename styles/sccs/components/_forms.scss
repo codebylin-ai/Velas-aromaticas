@@ -1,0 +1,33 @@
+@use "../utilities/variables" as v;
+
+form {
+  display: grid;
+  gap: 18px;
+  max-width: 650px;
+  padding: 25px;
+  background-color: v.$color-blanco;
+  border-radius: 12px;
+
+  div {
+    display: grid;
+    gap: 7px;
+  }
+}
+
+label {
+  font-weight: bold;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid v.$color-primario;
+  border-radius: v.$radio-boton;
+  font: inherit;
+
+  &:focus {
+    outline: 2px solid v.$color-primario;
+    outline-offset: 2px;
+  }
+}

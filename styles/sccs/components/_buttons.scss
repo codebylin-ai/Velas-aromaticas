@@ -1,0 +1,28 @@
+@use "../utilities/variables" as v;
+
+button {
+  width: fit-content;
+  padding: 12px 24px;
+  border: none;
+  border-radius: v.$radio-boton;
+  background-color: v.$color-primario;
+  color: v.$color-blanco;
+  cursor: pointer;
+  font: inherit;
+  font-weight: bold;
+
+  &:hover {
+    background-color: v.$color-primario-hover;
+  }
+}
+
+.boton-aroma {
+  background-color: v.$color-primario;
+  color: v.$color-blanco;
+  border: none;
+
+  &:hover {
+    background-color: v.$color-primario-hover;
+    color: v.$color-blanco;
+  }
+}

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aroma en Casa</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles/styles.css">
+    
+</head>
+
+<body>
+    <header>
+    <nav class="navbar navbar-expand-lg navbar-aroma">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                <img src="Imagenes/logo.jpeg" alt="Logo de Aroma en Casa" class="logo-bootstrap">
+                <span>Aroma en Casa</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+                aria-expanded="false" aria-label="Abrir menú de navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pages/productos.html">Nuestros productos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pages/beneficios.html">Beneficios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pages/sobrenosotros.html">Sobre nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pages/contacto.html">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+  </header>
+<main class="layout-inicio">
+
+    <section class="presentacion" aria-labelledby="titulo-principal">
+    <h1 id="titulo-principal">Aromas que abrazan tu casa</h1>
+    <p>
+        Descubrí nuestras velas artesanales de soja, creadas para transformar
+        cada espacio en un momento de calma y bienestar.
+    </p>
+
+    <a href="pages/productos.html" class="btn boton-aroma">
+        Ver todos los productos
+    </a>
+</section>
+
+<section class="galeria-carousel" aria-labelledby="titulo-galeria">
+    <h2 id="titulo-galeria">Lo más pedidos</h2>
+
+    <div id="carouselAromas" class="carousel slide carousel-aroma" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselAromas"
+                data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Aroma Jazmín y Gardenia"></button>
+
+            <button type="button" data-bs-target="#carouselAromas"
+                data-bs-slide-to="1"
+                aria-label="Aroma Lavanda y Enebro"></button>
+
+            <button type="button" data-bs-target="#carouselAromas"
+                data-bs-slide-to="2"
+                aria-label="Aroma Naranja y Mango"></button>
+        </div>
+
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="Imagenes/jazmingardenia.png"
+                    class="d-block w-100"
+                    alt="Vela artesanal de Jazmín y Gardenia">
+
+                <div class="carousel-caption">
+                    <h3>Jazmín y Gardenia</h3>
+                    <p>Un aroma floral para momentos de calma.</p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="Imagenes/lavanda.png"
+                    class="d-block w-100"
+                    alt="Vela artesanal de Lavanda y Enebro">
+
+                <div class="carousel-caption">
+                    <h3>Lavanda y Enebro</h3>
+                    <p>Una fragancia relajante y serena.</p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="Imagenes/narajamango.png"
+                    class="d-block w-100"
+                    alt="Vela artesanal de Naranja y Mango">
+
+                <div class="carousel-caption">
+                    <h3>Naranja y Mango</h3>
+                    <p>Una combinación fresca y energizante.</p>
+                </div>
+            </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button"
+            data-bs-target="#carouselAromas" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+
+        <button class="carousel-control-next" type="button"
+            data-bs-target="#carouselAromas" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+        </button>
+    </div>
+</section>
+
+
+
+<section class="seccion-productos" aria-labelledby="titulo-aromas">
+      <h2 id="titulo-aromas" class="text-center mb-4">Nuestros aromas</h2>
+
+      <div class="row g-4">
+
+        <article class="col-12 col-md-6">
+            <div class="card producto-bootstrap h-100">
+                <figure class="m-0">
+                    <img src="Imagenes/jazmingardenia.png"
+                        class="card-img-top"
+                        alt="Vela artesanal de Jazmín y Gardenia">
+
+                    <figcaption class="visually-hidden">
+                        Vela artesanal de soja.
+                    </figcaption>
+                </figure>
+
+                <div class="card-body text-center">
+                    <h3 class="card-title">Jazmín y Gardenia</h3>
+
+                    <a href="pages/productos.html#jazmingardenia"
+                        class="btn boton-aroma">
+                        Ver más
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <article class="col-12 col-md-6">
+            <div class="card producto-bootstrap h-100">
+                <figure class="m-0">
+                    <img src="Imagenes/kiwilima.png"
+                        class="card-img-top"
+                        alt="Vela artesanal de Kiwi y Lima">
+
+                    <figcaption class="visually-hidden">
+                        Vela artesanal de soja.
+                    </figcaption>
+                </figure>
+
+                <div class="card-body text-center">
+                    <h3 class="card-title">Kiwi y Lima</h3>
+
+                    <a href="pages/productos.html#kiwilima"
+                        class="btn boton-aroma">
+                        Ver más
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <article class="col-12 col-md-6">
+            <div class="card producto-bootstrap h-100">
+                <figure class="m-0">
+                    <img src="Imagenes/lavanda.png"
+                        class="card-img-top"
+                        alt="Vela artesanal de Lavanda y Enebro">
+
+                    <figcaption class="visually-hidden">
+                        Vela artesanal de soja.
+                    </figcaption>
+                </figure>
+
+                <div class="card-body text-center">
+                    <h3 class="card-title">Lavanda y Enebro</h3>
+
+                    <a href="pages/productos.html#lavandayenebro"
+                        class="btn boton-aroma">
+                        Ver más
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <article class="col-12 col-md-6">
+            <div class="card producto-bootstrap h-100">
+                <figure class="m-0">
+                    <img src="Imagenes/lilasandalo.png"
+                        class="card-img-top"
+                        alt="Vela artesanal de Lila y Sándalo">
+
+                    <figcaption class="visually-hidden">
+                        Vela artesanal de soja.
+                    </figcaption>
+                </figure>
+
+                <div class="card-body text-center">
+                    <h3 class="card-title">Lila y Sándalo</h3>
+
+                    <a href="pages/productos.html#lilaysandalo"
+                        class="btn boton-aroma">
+                        Ver más
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <article class="col-12 col-md-6">
+            <div class="card producto-bootstrap h-100">
+                <figure class="m-0">
+                    <img src="Imagenes/lima.png"
+                        class="card-img-top"
+                        alt="Vela artesanal de Lima, Alphaca y Cítrico">
+
+                    <figcaption class="visually-hidden">
+                        Vela artesanal de soja.
+                    </figcaption>
+                </figure>
+
+                <div class="card-body text-center">
+                    <h3 class="card-title">Lima, Alphaca y Cítrico</h3>
+
+                    <a href="pages/productos.html#limacitrico"
+                        class="btn boton-aroma">
+                        Ver más
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <article class="col-12 col-md-6">
+            <div class="card producto-bootstrap h-100">
+                <figure class="m-0">
+                    <img src="Imagenes/liriolotus.png"
+                        class="card-img-top"
+                        alt="Vela artesanal de Lirio y Lotus">
+
+                    <figcaption class="visually-hidden">
+                        Vela artesanal de soja.
+                    </figcaption>
+                </figure>
+
+                <div class="card-body text-center">
+                    <h3 class="card-title">Lirio y Lotus</h3>
+
+                    <a href="pages/productos.html#liriolotus"
+                        class="btn boton-aroma">
+                        Ver más
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <article class="col-12 col-md-6">
+            <div class="card producto-bootstrap h-100">
+                <figure class="m-0">
+                    <img src="Imagenes/narajamango.png"
+                        class="card-img-top"
+                        alt="Vela artesanal de Naranja y Mango">
+
+                    <figcaption class="visually-hidden">
+                        Vela artesanal de soja.
+                    </figcaption>
+                </figure>
+
+                <div class="card-body text-center">
+                    <h3 class="card-title">Naranja y Mango</h3>
+
+                    <a href="pages/productos.html#naranjamango"
+                        class="btn boton-aroma">
+                        Ver más
+                    </a>
+                </div>
+            </div>
+        </article>
+
+        <article class="col-12 col-md-6">
+            <div class="card producto-bootstrap h-100">
+                <figure class="m-0">
+                    <img src="Imagenes/perafressia.png"
+                        class="card-img-top"
+                        alt="Vela artesanal de Pera y Fressia">
+
+                    <figcaption class="visually-hidden">
+                        Vela artesanal de soja.
+                    </figcaption>
+                </figure>
+
+                <div class="card-body text-center">
+                    <h3 class="card-title">Pera y Fressia</h3>
+
+                    <a href="pages/productos.html#perafresia"
+                        class="btn boton-aroma">
+                        Ver más
+                    </a>
+                </div>
+            </div>
+        </article>
+
+      </div>
+      </section>
+    </main>
+
+    <footer>
+        <section aria-labelledby="redes">
+              <h3 id="redes">Nuestras redes</h3>
+
+            <ul>
+                <li>
+                     <a href="https://wa.me/542645242174" target="_blank">
+                       WhatsApp
+                     </a>
+                </li>
+
+                <li>
+                    <a href="https://www.instagram.com/_aromaencasa?igsh=bGc2ZWNsZWpwanVx" target="_blank">
+                    Instagram
+                    </a>
+                </li>
+
+            </ul>       
+                    
+                
+            
+        </section>
+       
+        <p>Creado por Pauli</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

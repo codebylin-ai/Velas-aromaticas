@@ -1,0 +1,98 @@
+@use "../utilities/variables" as v;
+
+.layout-inicio {
+  display: grid;
+  grid-template-areas:
+    "presentacion"
+    "galeria"
+    "productos";
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+.presentacion {
+  grid-area: presentacion;
+  padding: 28px;
+  background-color: v.$color-superficie;
+  border-left: 6px solid v.$color-primario;
+  border-radius: v.$radio-tarjeta;
+  box-shadow: v.$sombra-tarjeta;
+
+  h1 {
+    margin-bottom: 16px;
+    color: v.$color-primario;
+    font-size: 2rem;
+  }
+
+  p {
+    margin-bottom: 22px;
+    line-height: 1.7;
+  }
+}
+
+.galeria-carousel {
+  grid-area: galeria;
+
+  h2 {
+    margin-bottom: 20px;
+    color: v.$color-texto;
+    text-align: center;
+  }
+}
+
+.seccion-productos {
+  grid-area: productos;
+}
+
+.carousel-aroma {
+  overflow: hidden;
+  border: 3px solid v.$color-superficie;
+  border-radius: v.$radio-tarjeta;
+  box-shadow: v.$sombra-tarjeta;
+
+  .carousel-item img {
+    height: 360px;
+    object-fit: cover;
+  }
+
+  .carousel-caption {
+    right: 10%;
+    bottom: 25px;
+    left: 10%;
+    padding: 12px;
+    background-color: v.$color-superposicion;
+    border-radius: v.$radio-boton;
+
+    h3 {
+      color: v.$color-blanco;
+    }
+
+    p {
+      margin: 0;
+    }
+  }
+
+  .carousel-indicators [data-bs-target] {
+    background-color: v.$color-primario;
+  }
+}
+
+@media (min-width: 1024px) {
+  .layout-inicio {
+    grid-template-areas:
+      "presentacion galeria"
+      "presentacion productos";
+    grid-template-columns: 300px minmax(0, 1fr);
+    gap: 48px;
+    align-items: start;
+  }
+
+  .presentacion {
+    position: sticky;
+    top: 25px;
+
+    h1 {
+      font-size: 2.4rem;
+    }
+  }
+}

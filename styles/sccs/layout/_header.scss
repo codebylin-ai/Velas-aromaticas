@@ -1,0 +1,37 @@
+@use "../utilities/variables" as v;
+
+.encabezado {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 130px;
+  padding: 20px 8%;
+  background-color: v.$color-superficie;
+}
+
+.logo {
+  position: absolute;
+  top: 50%;
+  left: 8%;
+  transform: translateY(-50%);
+
+  img {
+    display: block;
+    width: 65px;
+    height: 65px;
+    max-width: 65px;
+    object-fit: cover;
+    border: 2px solid v.$color-primario;
+    border-radius: 50%;
+  }
+}
+
+.logo-bootstrap {
+  width: 70px !important;
+  height: 70px !important;
+  max-width: 70px !important;
+  object-fit: cover;
+  border: 2px solid v.$color-primario;
+  border-radius: 50%;
+}

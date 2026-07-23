@@ -1,0 +1,10 @@
+@use "../utilities/variables" as v;
+
+body {
+  font-family: v.$fuente-principal;
+}
+
+main h2 {
+  color: v.$color-texto;
+  font-size: 2rem;
+}

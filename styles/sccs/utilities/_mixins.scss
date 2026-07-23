@@ -1,0 +1,15 @@
+@use "variables" as v;
+
+@mixin tarjeta {
+  overflow: hidden;
+  border-radius: v.$radio-tarjeta;
+  box-shadow: v.$sombra-tarjeta;
+}
+
+@mixin elevar-al-hover {
+  transition: transform 0.3s ease;
+
+  &:hover {
+    transform: translateY(-7px);
+  }
+}

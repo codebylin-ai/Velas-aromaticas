@@ -1,0 +1,52 @@
+@use "../utilities/variables" as v;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  grid-template-areas:
+    "encabezado"
+    "contenido"
+    "pie";
+  grid-template-rows: auto 1fr auto;
+  background-color: v.$color-fondo;
+  color: v.$color-texto;
+}
+
+header {
+  grid-area: encabezado;
+}
+
+main {
+  grid-area: contenido;
+  width: min(1100px, 92%);
+  margin: 0 auto;
+  padding: 35px 0;
+}
+
+footer {
+  grid-area: pie;
+}
+
+figure {
+  margin: 20px 0;
+
+  img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    margin: auto;
+    border-radius: 12px;
+  }
+}
+
+figcaption {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  text-align: center;
+}

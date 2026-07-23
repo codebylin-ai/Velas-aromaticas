@@ -160,16 +160,27 @@ footer a:hover {
     padding: 0.75rem 0;
   }
 }
-button {
-  width: fit-content;
+.boton-aroma, button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   padding: 12px 24px;
   border: none;
   border-radius: 6px;
-  background-color: #ae604b;
   color: #ffffff;
   cursor: pointer;
   font: inherit;
   font-weight: bold;
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+.boton-aroma:hover, button:hover {
+  transform: translateY(-2px);
+}
+
+button {
+  width: fit-content;
+  background-color: #ae604b;
 }
 button:hover {
   background-color: #8f4c3b;
@@ -177,8 +188,6 @@ button:hover {
 
 .boton-aroma {
   background-color: #ae604b;
-  color: #ffffff;
-  border: none;
 }
 .boton-aroma:hover {
   background-color: #8f4c3b;
@@ -198,6 +207,9 @@ section[aria-labelledby=titulo-productos] > h2 {
 }
 .productos-grid article,
 section[aria-labelledby=titulo-productos] article {
+  overflow: hidden;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(70, 45, 32, 0.12);
   transition: transform 0.3s ease;
 }
 .productos-grid article:hover,
@@ -206,10 +218,7 @@ section[aria-labelledby=titulo-productos] article:hover {
 }
 .productos-grid article,
 section[aria-labelledby=titulo-productos] article {
-  overflow: hidden;
   background-color: #ffffff;
-  border-radius: 14px;
-  box-shadow: 0 8px 24px rgba(70, 45, 32, 0.12);
   text-align: center;
 }
 .productos-grid article img,
@@ -345,6 +354,27 @@ section[aria-labelledby=titulo-productos] article a:hover {
     font-size: 2.4rem;
   }
 }
+@keyframes entrada-suave {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.presentacion {
+  animation: entrada-suave 0.7s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .presentacion,
+  .producto-bootstrap {
+    animation: none;
+    transition: none;
+  }
+}
 form {
   display: grid;
   gap: 18px;
@@ -469,5 +499,24 @@ textarea:focus {
   }
   .lista-beneficios {
     grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 767.98px) {
+  form {
+    width: 100%;
+    padding: 20px;
+  }
+  .tarjeta-info {
+    padding: 22px;
+  }
+  .introduccion {
+    font-size: 1rem;
+  }
+  footer {
+    padding: 20px 5%;
+  }
+  footer ul {
+    flex-wrap: wrap;
+    gap: 12px;
   }
 }

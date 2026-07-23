@@ -13,12 +13,10 @@ section[aria-labelledby="titulo-productos"] {
   }
 
   article {
-    @include m.elevar-al-hover;
+    @include m.tarjeta(v.$sombra-suave);
+    @include m.elevar-al-hover(-7px, 0.3s);
 
-    overflow: hidden;
     background-color: v.$color-blanco;
-    border-radius: v.$radio-tarjeta;
-    box-shadow: v.$sombra-suave;
     text-align: center;
 
     img {
@@ -53,8 +51,8 @@ section[aria-labelledby="titulo-productos"] {
 }
 
 .producto-bootstrap {
-  @include m.tarjeta;
-  @include m.elevar-al-hover;
+  @include m.tarjeta(v.$sombra-tarjeta, v.$radio-tarjeta);
+  @include m.elevar-al-hover(-7px, 0.3s);
 
   border: none;
 

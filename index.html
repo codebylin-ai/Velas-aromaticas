@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aroma en Casa</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
     <link rel="stylesheet" href="styles/styles.css">
     
 </head>
@@ -48,7 +49,7 @@
   </header>
 <main class="layout-inicio">
 
-    <section class="presentacion" aria-labelledby="titulo-principal">
+    <section class="presentacion" aria-labelledby="titulo-principal" data-aos="fade-right">
     <h1 id="titulo-principal">Aromas que abrazan tu casa</h1>
     <p>
         Descubrí nuestras velas artesanales de soja, creadas para transformar
@@ -60,7 +61,7 @@
     </a>
 </section>
 
-<section class="galeria-carousel" aria-labelledby="titulo-galeria">
+  <section class="galeria-carousel" aria-labelledby="titulo-galeria" data-aos="fade-up">
     <h2 id="titulo-galeria">Lo más pedidos</h2>
 
     <div id="carouselAromas" class="carousel slide carousel-aroma" data-bs-ride="carousel">
@@ -129,7 +130,7 @@
 
 
 
-<section class="seccion-productos" aria-labelledby="titulo-aromas">
+<section class="seccion-productos" aria-labelledby="titulo-aromas" data-aos="fade-up" data-aos-delay="100">
       <h2 id="titulo-aromas" class="text-center mb-4">Nuestros aromas</h2>
 
       <div class="row g-4">
@@ -348,6 +349,14 @@
         <p>Creado por Pauli</p>
     </footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+  AOS.init({
+    duration: 700,
+    once: true,
+    offset: 80
+  });
+   </script>
 
 </body>
 </html>

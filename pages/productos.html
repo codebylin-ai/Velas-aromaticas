@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Productos | Aroma en Casa</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
     <link rel="stylesheet" href="../styles/styles.css">
     
 </head>
@@ -53,7 +54,7 @@
     </header>
     
     <main>
-        <section aria-labelledby="titulo-productos">
+        <section aria-labelledby="titulo-productos" data-aos="fade-up">
             <h2 id="titulo-productos">Nuestros productos</h2>
 
             <article id="jazmingardenia">
@@ -156,6 +157,15 @@
         <p>Creado por Pauli</p>
     </footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+   <script>
+  AOS.init({
+    duration: 700,
+    once: true,
+    offset: 80
+  });
+   </script>
+    
 
 </body>
 </html>

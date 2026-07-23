@@ -1,15 +1,18 @@
 @use "variables" as v;
 
-@mixin tarjeta {
+@mixin tarjeta(
+  $sombra: v.$sombra-tarjeta,
+  $radio: v.$radio-tarjeta
+) {
   overflow: hidden;
-  border-radius: v.$radio-tarjeta;
-  box-shadow: v.$sombra-tarjeta;
+  border-radius: $radio;
+  box-shadow: $sombra;
 }
 
-@mixin elevar-al-hover {
-  transition: transform 0.3s ease;
+@mixin elevar-al-hover($distancia: -7px, $duracion: 0.3s) {
+  transition: transform $duracion ease;
 
   &:hover {
-    transform: translateY(-7px);
+    transform: translateY($distancia);
   }
 }

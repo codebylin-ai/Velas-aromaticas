@@ -18,7 +18,7 @@ Sitio web de un emprendimiento de velas artesanales de soja.
 
 ## Sitio desplegado
 
-[Ver Aroma en Casa](PEGÁ_ACÁ_EL_LINK_DE_NETLIFY_O_VERCEL)
+[Ver Aroma en Casa](https://aromaencasa.netlify.app/)
 
 ## Desarrollo local
 

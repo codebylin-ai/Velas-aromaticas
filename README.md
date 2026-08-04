@@ -18,10 +18,10 @@ Sitio web de un emprendimiento de velas artesanales de soja.
 
 ## Sitio desplegado
 
-[Abrir Aroma en Casa](https://codebylin-ai.github.io/Velas-aromaticas/)
+[Ver Aroma en Casa](PEGÁ_ACÁ_EL_LINK_DE_NETLIFY_O_VERCEL)
 
 ## Desarrollo local
 
 ```bash
 npm install
-npx sass --no-source-map --watch styles/scss/main.scss:styles/styles.css
+npm run watch

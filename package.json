@@ -1,5 +1,9 @@
 {
+  "scripts": {
+    "build": "sass --no-source-map scss/main.scss styles/styles.css",
+    "watch": "sass --no-source-map --watch scss/main.scss:styles/styles.css"
+      },
   "devDependencies": {
     "sass": "^1.101.6"
-  }
+     }
 }

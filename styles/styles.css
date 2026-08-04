@@ -200,7 +200,9 @@ section[aria-labelledby=titulo-productos] {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 32px;
 }
+.productos-grid > h1,
 .productos-grid > h2,
+section[aria-labelledby=titulo-productos] > h1,
 section[aria-labelledby=titulo-productos] > h2 {
   grid-column: 1/-1;
   text-align: center;
